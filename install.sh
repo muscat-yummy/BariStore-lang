@@ -1,7 +1,7 @@
 #!/bin/sh
 # One-line installer for the isolated BariStore language test.
 # Keep this shell bootstrap short: no heredocs and no nested pipes.
-SOURCE='https://raw.githubusercontent.com/muscat-yummy/BariStore-lang/faac4389a02c6b0fca601204f76b5f50486adead/install-baristore-lang.py'
+SOURCE='https://raw.githubusercontent.com/muscat-yummy/BariStore-lang/bbc83364570fef19c6744a201d9ac191f1189828/install-baristore-lang.py'
 WORK="$HOME/Documents/.baristore-lang-download-$$"
 
 if [ "${TERM_PROGRAM:-}" != "a-Shell" ]; then
